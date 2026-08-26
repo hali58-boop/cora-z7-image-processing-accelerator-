@@ -12,7 +12,7 @@ The system streams $512 \times 512$ RGB pixel data from DDR memory into a custom
 
 | Initial Input | Grayscale Output | Edge Detected Output | 
 | :---: | :---: | :---: | 
-| ![Initial image](input_image.jpg) | ![Grayscale image](output_grayscale_image.png) | ![Edge detected image](output_sobel_image.png) | 
+| <img src="input_image.jpg" width="250" alt="Initial Image"> | <img src="output_grayscale_image.png" width="250" alt="Grayscale Image"> | <img src="output_sobel_image.png" width="250" alt="Sobel Edge Output"> | 
 
 ## Hardware Specifications
 
